@@ -9,7 +9,9 @@
 >[Configuration](https://github.com/juan-cardelino/facial-landmark-detection/wiki/Configuration)
 
 >Tutorials
+>
 >Domain change
+>
 >Segmentation
 
 
