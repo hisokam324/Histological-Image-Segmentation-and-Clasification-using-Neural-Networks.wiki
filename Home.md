@@ -8,7 +8,7 @@
 >
 >[Configuration](https://github.com/juan-cardelino/facial-landmark-detection/wiki/Configuration)
 
->Tutorials
+>Tutorials(https://github.com/hisokam324/Pasantia/wiki/Tutorials)
 >
 >Domain change
 >
