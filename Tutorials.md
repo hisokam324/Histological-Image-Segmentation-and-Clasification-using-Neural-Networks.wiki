@@ -1,20 +1,73 @@
 # Tutorials
 
+This folder contains tutorials made in Python Notebooks to understand PyTorch and basic Neural Networks. PyTorch is used in the main code to create Neural Networks based on the U-Net architecture.
+
 ## Index
 
-[Pytorch](#pytorch)
+- [PyTorch](#pytorch)
+- [Neural Networks](#neural-networks)
 
-[Neural networks](#neural-networks)
+## PyTorch
 
-## Pytorch
+PyTorch is an open-source machine learning library developed by Facebook's AI Research lab (FAIR). It's widely used for building and training deep learning models, especially in research and production.
+
+### Key Features
+
+- **Tensors**: PyTorch handles data using tensors, which are similar to NumPy arrays. This makes them easier to understand if you're already familiar with NumPy. Tensors can run on both CPU and GPU, allowing for fast computation.
+
+- **Autograd**: PyTorch includes `autograd`, a powerful automatic differentiation engine used to compute gradients for optimization.
+
+- **Neural Networks (`torch.nn`)**: PyTorch provides a set of pre-built classes through `torch.nn`, which act as building blocks for creating complex neural network architectures.
+
+- **Dynamic Computation Graphs**: PyTorch uses a dynamic computation graph (define-by-run), which means the graph is built at runtime. This makes the framework easier to debug and more flexible.
+
+- **GPU Support**: PyTorch integrates well with CUDA (NVIDIA’s GPU API), enabling accelerated model training on GPUs.
+
+### Credits
+
+The following tutorials were extracted and adapted from:
+- [PyTorch.org](https://docs.pytorch.org/tutorials/beginner/introyt/introyt_index.html)
+- [YouTube Playlist](https://www.youtube.com/playlist?list=PL_lsbAsL_o2CTlGHgMxNrKhzP97BaG9ZN)
 
 ### Dataset
 
-Data MINST
+To test PyTorch’s capabilities (neural network creation and training), it is define a problem that can be solved using a neural network. For this purpose, it was selected **digit classification using the MNIST dataset**.
 
 ### Notebooks
 
+These tutorials consist of YouTube videos and the following Python Notebooks:
+
+---
+
 #### Tensors
+
+This notebook gives an overview of torch tensors, including how to create and manipulate them.
+
+**Creation methods:**
+
+- `torch.empty(shape)`
+- `torch.zeros(shape)`
+- `torch.ones(shape)`
+- `torch.rand(shape)`
+- `torch.empty_like(tensor)`
+- `torch.zeros_like(tensor)`
+- `torch.ones_like(tensor)`
+- `torch.rand_like(tensor)`
+- `torch.tensor(data)` – creates a tensor from a tuple, list, array, or existing tensor.
+
+**Data types:**
+
+- `torch.bool`
+- `torch.int8`
+- `torch.uint8`
+- `torch.int16`
+- `torch.int32`
+- `torch.int64`
+- `torch.half`
+- `torch.float`
+- `torch.double`
+- `torch.bfloat`
+
 
 #### Autograd
 
