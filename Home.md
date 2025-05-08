@@ -17,4 +17,4 @@
 
 # More information
 
-[Miro](https://miro.com/app/board/uXjVKVwTq8w=/)
+Aca poner algun link a cosas importantes
