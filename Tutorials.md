@@ -1,5 +1,3 @@
-# Tutorials
-
 This folder contains tutorials made in Python Notebooks to understand PyTorch and basic Neural Networks. PyTorch is used in the main code to create Neural Networks based on the U-Net architecture.
 
 ## Index
