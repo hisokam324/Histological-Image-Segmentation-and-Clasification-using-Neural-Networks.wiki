@@ -1,15 +1,15 @@
 This folder contains tutorials made in Python Notebooks to understand PyTorch and basic Neural Networks. PyTorch is used in the main code to create Neural Networks based on the U-Net architecture.
 
-## Index
+# Index
 
 - [PyTorch](#pytorch)
 - [Neural Networks](#neural-networks)
 
-## PyTorch
+# PyTorch
 
 PyTorch is an open-source machine learning library developed by Facebook's AI Research lab (FAIR). It's widely used for building and training deep learning models, especially in research and production.
 
-### Key Features
+## Key Features
 
 - **Tensors**: PyTorch handles data using tensors, which are similar to NumPy arrays. This makes them easier to understand if you're already familiar with NumPy. Tensors can run on both CPU and GPU, allowing for fast computation.
 
@@ -21,23 +21,23 @@ PyTorch is an open-source machine learning library developed by Facebook's AI Re
 
 - **GPU Support**: PyTorch integrates well with CUDA (NVIDIA’s GPU API), enabling accelerated model training on GPUs.
 
-### Credits
+## Credits
 
 The following tutorials were extracted and adapted from:
 - [PyTorch.org](https://docs.pytorch.org/tutorials/beginner/introyt/introyt_index.html)
 - [YouTube Playlist](https://www.youtube.com/playlist?list=PL_lsbAsL_o2CTlGHgMxNrKhzP97BaG9ZN)
 
-### Dataset
+## Dataset
 
 To test PyTorch’s capabilities (neural network creation and training), it is define a problem that can be solved using a neural network. For this purpose, it was selected **digit classification using the MNIST dataset**.
 
-### Notebooks
+## Notebooks
 
 These tutorials consist of YouTube videos and the following Python Notebooks:
 
 ---
 
-#### Tensors
+### Tensors
 
 This notebook gives an overview of torch tensors, including how to create and manipulate them.
 
@@ -67,44 +67,44 @@ This notebook gives an overview of torch tensors, including how to create and ma
 - `torch.bfloat`
 
 
-#### Autograd
+### Autograd
 
-#### Models
+### Models
 
-#### Tensorborad
+### Tensorborad
 
-#### Training
+### Training
 
-## Neural networks
+# Neural networks
 
-### Datasets
+## Datasets
 
-#### Minst
+### Minst
 
-#### Bowl
+### Bowl
 
-##### Data y
+#### Data y
 
-##### Data z
+#### Data z
 
-### Notebooks
+## Notebooks
 
-#### Practice
+### Practice
 
-##### Introduction
+#### Introduction
 
-##### AutoGrad
+#### AutoGrad
 
-##### CNN
+#### CNN
 
-##### MLP
+#### MLP
 
-##### RNR
+#### RNR
 
-#### Networks
+### Networks
 
-### Auxiliary
+## Auxiliary
 
-#### Models
+### Models
 
-#### Utils
+### Utils
