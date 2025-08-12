@@ -51,7 +51,7 @@ This notebook gives an overview of torch tensors, including how to create and ma
 - `torch.zeros_like(tensor)`
 - `torch.ones_like(tensor)`
 - `torch.rand_like(tensor)`
-- `torch.tensor(data)` – creates a tensor from a tuple, list, array, or existing tensor.
+- `torch.tensor(data)` – creates a tensor from a tuple, list, array, or existing tensor
 
 **Data types:**
 
@@ -66,10 +66,36 @@ This notebook gives an overview of torch tensors, including how to create and ma
 - `torch.double`
 - `torch.bfloat`
 
+**Useful methods:**
+
+- `clone()` - copy tensor
+- `to()` - set datatype or device
+- `detach()` - disable autograd
+- `unsqueeze(dim)` - adds dimension in given position
+- `squeeze(dim)` - delete dimension in given position
+- `reshape(shape)` - change shape
 
 ### Autograd
 
-### Models
+This notebook gives an overview on Autograd calculation, the role of Autograd in trainning and how to turn it on and off as needed
+
+When two tensors are use to make an operation, the resulting tensor keep information about the two "parent" tensors and the operation made. This information could be later use to calculate the gradient of the tensor with the function `backward()`. This process is known as Autograd.
+
+### Building models
+
+This notebook gives an overview on the class `torch.nn.Module` and `torch.nn.Parameter`
+
+Normally, classes inherit from `Module` and have a `forward()` method where operations are performed.
+
+*torch.nn functions:*
+
+- `Module` - base class meant to encapsulate behaviors specific to Pytorch Model and their components.
+- `Conv2D()` - 2D convolution
+- `Linear()` -  
+
+
+
+
 
 ### Tensorborad
 
