@@ -87,19 +87,32 @@ This notebook gives an overview on the class `torch.nn.Module` and `torch.nn.Par
 
 Normally, classes inherit from `Module` and have a `forward()` method where operations are performed.
 
-*torch.nn functions:*
+*torch.nn basic model functions:*
 
 - `Module` - base class meant to encapsulate behaviors specific to Pytorch Model and their components.
-- `Conv2D()` - 2D convolution
-- `Linear()` -  
+- `Linear()` - Fully connected neuron layer for vector process.
+- `Softmax()` - Normalization layer given by: $$Softmax(z_j) = \frac{e^{z_j}}{\sum_{i=1}^{N}e^{z_i}}$$.
+- `Conv2D()` - 2D convolution layer for matrix process.
+- `MaxPooling()` - Matrix dimension reduction function by maximum value.
+- `AveragePooling()` - Matrix dimension reduction function by average value.
+- `ReLu()` - Activation function given by: $$ReLu(x) =u(x)x$$.
+- `LeakyReLu()` - Activation function given by $$LeakyReLu(x)=u(-x)\alpha x + u(x)x$$.
+- `Sigmoid()` - Activation function given by: $$Sigmoid(x)=\frac{1}{1+exp(-x)}$$.
 
+### Tensorboard
 
-
-
-
-### Tensorborad
+This notebook gives an overview on Tensorboard tool to analyze models inner function.
 
 ### Training
+
+This notebook gives an overview on model training, introducing:
+
+- `Dataset` - base class meant to encapsulate behaviors specific to Pytorch Model and their components.
+- `DataLoader` - Fully connected neuron layer for vector process.
+- `transform` - Normalization layer given by: $$Softmax(z_j) = \frac{e^{z_j}}{\sum_{i=1}^{N}e^{z_i}}$$.
+- Loss function - Way to calculate loss and gradient
+- Optimizer - Way to use gradient information, all optimizers have learning rate `ln` which indicates the step size in gradient decent direction and are appley in model parameters.
+- Training loop - Iterative loop compound by epochs where model calculate gradient and actualize parameters.
 
 # Neural networks
 
