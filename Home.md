@@ -1,20 +1,9 @@
 # Index
 
->[Programs](https://github.com/juan-cardelino/facial-landmark-detection/wiki/Programs)
+>[Tutorials](https://github.com/hisokam324/Histological-Image-Segmentation-and-Clasification-using-Neural-Networks/wiki/Tutorials)
 >
->[Modules](https://github.com/juan-cardelino/facial-landmark-detection/wiki/Modules)
->
->[Database analisis](https://github.com/juan-cardelino/facial-landmark-detection/wiki/Database)
->
->[Configuration](https://github.com/juan-cardelino/facial-landmark-detection/wiki/Configuration)
-
->[Tutorials](https://github.com/hisokam324/Pasantia/wiki/Tutorials)
->
->Domain change
->
->Segmentation
-
+>[src](https://github.com/hisokam324/Histological-Image-Segmentation-and-Clasification-using-Neural-Networks/wiki/src)
 
 # More information
 
-Aca poner algun link a cosas importantes
+More information about code in [GitHub Pages](https://hisokam324.github.io/Histological-Image-Segmentation-and-Clasification-using-Neural-Networks/)
