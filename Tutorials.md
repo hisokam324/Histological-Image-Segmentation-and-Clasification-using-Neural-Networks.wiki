@@ -35,8 +35,6 @@ To test PyTorch’s capabilities (neural network creation and training), it is d
 
 These tutorials consist of YouTube videos and the following Python Notebooks:
 
----
-
 ### Tensors
 
 This notebook gives an overview of torch tensors, including how to create and manipulate them.
@@ -114,25 +112,49 @@ This notebook gives an overview on model training, introducing:
 - Optimizer - Way to use gradient information, all optimizers have learning rate `ln` which indicates the step size in gradient decent direction and are appley in model parameters.
 - Training loop - Iterative loop compound by epochs where model calculate gradient and actualize parameters.
 
-# Neural networks
+# Neural Networks
+
+Neural networks are computational models inspired by the functioning of the human brain. Their purpose is to emulate the brain’s ability to process information and recognize patterns.
+
+The human brain is composed of numerous interconnected neurons distributed across different regions. Each neuron receives signals from a group of other neurons, processes them, and transmits the information onward. Artificial neural networks aim to replicate this behavior through units called artificial neurons. These neurons receive input signals, weight them according to specific parameters, sum them, apply an activation function, and then transmit the result.
+
+The most basic neural network structures organize artificial neurons into interconnected layers. These layers are typically classified into three types: the input layer, which receives the data; one or more hidden layers, where intermediate processing takes place; and the output layer, which delivers the final result.
+
+The creation of a neural network involves two main stages. First, the model’s architecture must be defined, specifying the number of layers, the number of neurons in each layer, and the interconnections between them. Second, the training process is carried out, during which the network’s generated output is compared to the expected output in order to calculate the resulting error. An optimization algorithm—commonly gradient descent—is then applied to adjust the network’s weights in the direction that minimizes this error. This procedure is repeated iteratively until the model achieves a satisfactory level of accuracy or learning become inefficient. 
 
 ## Datasets
 
-### Minst
+To test Neural Networks models in this folder, they are training using que following datasets.
 
-### Bowl
+### MNIST
 
-#### Data y
+The MNIST dataset (Modified National Institute of Standards and Technology) is a collection of handwritten digit images, commonly used to train machine learning models, particularly for image classification tasks.
 
-#### Data z
+### Data Science Bowl 2018
+
+The Data Science Bowl 2018 dataset is a collection of divergent medical images, meant for a nuclei segmentation competition in [Kaggle](https://www.kaggle.com/competitions/data-science-bowl-2018)
+
+#### Data Y
+
+Portion of dataset with images and mask for nuclei segmentation.
+
+#### Data Z
+
+Portion of dataset with images for autoencoder training, containing and expanding Data_Y images.
 
 ## Notebooks
+
+This tutorial consist in [OpenFing](https://open.fing.edu.uy/courses/dlbioim/) videos and the following notebooks.
 
 ### Practice
 
 #### Introduction
 
+Handwritten Digit Recognition over MNIST dataset with Manual Feature Extraction. This was made by 2 methods using 2 features. Fist method divide images in upper and lower half and calculates mean in each half. Second method calculates mean and standard deviation of the whole image.
+
 #### AutoGrad
+
+
 
 #### CNN
 
