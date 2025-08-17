@@ -10,7 +10,7 @@ Create `load.py` file to make `DataLoader` from dataset.
 
 ### configuration
 
-Create `configuration.json` file whit:
+Create `configuration.json` file with:
 - path - Important paths.
   - models - `models.py` path.
   - history - History folder path.
