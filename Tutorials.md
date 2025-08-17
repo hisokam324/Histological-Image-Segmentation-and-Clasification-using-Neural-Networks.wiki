@@ -146,26 +146,69 @@ Portion of dataset with images for autoencoder training, containing and expandin
 
 This tutorial consist in [OpenFing](https://open.fing.edu.uy/courses/dlbioim/) videos and the following notebooks.
 
-### Practice
+### Pre existing
 
 #### Introduction
 
-Handwritten Digit Recognition over MNIST dataset with Manual Feature Extraction. This was made by 2 methods using 2 features. Fist method divide images in upper and lower half and calculates mean in each half. Second method calculates mean and standard deviation of the whole image.
+Handwritten digit recognition over MNIST dataset with manual feature extraction. This was made by 2 methods using 2 features. Fist method divide images in upper and lower half and calculates mean in each half. Second method calculates mean and standard deviation of the whole image.
 
 #### AutoGrad
 
+This notebook gives an overview on pytorch autograd by 3 simple tasks.
 
-
-#### CNN
+- Calculate gradient
+- Finding roots
+- Train basic multi layer perceptron
 
 #### MLP
 
-#### RNR
+This notebook gives an overview on multi layer perceptron over MNIST dataset. Images are vectorized (converted from a matrix to a one-dimensional vector), this process loss some structural information.
 
-### Networks
+#### CNN
+
+This notebook gives an overview on convolutional neural networks over MNIST dataset. This model convolutes kernels over matrix (image or feature map), preserving structural information.
+
+#### RNN
+
+This notebook gives an overview on recurrent neural networks over a manual sin dataset. This model use a Time series vector as input to calculate another Time series vector output, "predicting future".
+
+- Create sin dataset with 3 parts: present, near future and distant future.
+- Use present to predict near future.
+- Use near future predictions to estimate far future.
+
+### New
+
+#### UNet
+
+This notebook gives an overview on UNet training over Data_Y dataset. 
+
+#### Auto
+
+This notebook gives an overview on Autoencoder training over Data_Z dataset. 
+
+#### Transfer
+
+This notebook gives an overview on transfer learning between the Autoencoder and UNet models. 
 
 ## Auxiliary
 
+Auxiliary Python files
+
+### Compres_y
+
+Extracts Data_Y and Data_Z from Data Science Bowl 2018 dataset.
+
 ### Models
 
+Implementation of 4 layers UNet and Autoencoder models using Pytorch.
+
 ### Utils
+
+General functions used by many notebooks.
+
+- `select_device()` - Search if GPU is available. If is available select GPU, if not select CPU.
+- `loas_images()` - Load Data_Y or Data_Z images and masks(only on Data_Y).
+- `create_loader()` - Create DataLoaders from data.
+- `dice()` - calculates Dice coefficient.
+- `jaccard()` - calculates Jaccard index.
+- `test_similaruty()` - calculates Dice and Jaccard.
