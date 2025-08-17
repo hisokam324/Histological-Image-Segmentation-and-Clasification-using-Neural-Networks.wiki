@@ -67,7 +67,7 @@ Create testing files, using `load.py` and `utils.py` functions.
 - model, _, _ - Create with `utils.set_model()`.
 - model - Train and update model with `utils.test_segmentation()` or `utils.test_clasification()`.
 
-## Presentation
+## Loss Graph
 
 Create `graph.py` with `ulits.graph()`.
 
