@@ -6,6 +6,8 @@ Process to add a new training.
 
 Create `load.py` file to make `DataLoader` from dataset.
 
+- `get_loaders()` - Get `DataLoader` from data.
+
 ## Training and Testing
 
 ### configuration
@@ -74,6 +76,38 @@ Create `graph.py` with `ulits.graph()`.
 
 # Auxiliary
 
+Auxiliary Python files.
+
 ## Utils
 
+General functions used by other files.
+
+- `select_device()` - Search if GPU is available. If is available select GPU, if not select CPU.
+- `create_loader()` - Create DataLoaders from data.
+- `save_json()` - Save model training and validation losses in a Json file located in history path.
+- `select_model()` - Select model by console or use `configuration.json` default.
+- `train()` - Basic train function meant for autoencoders, segmentation and classification.
+- `test()` - Basic test function meant for autoencoder, segmentation and classification.
+- `set_train()` - Set train hyperparameters from `configuration.json`.
+- `set_model()` - Create and set model from `configuration.json`.
+- `train_loop()` - Full train loop.
+- `separate()` - Separate model keys list by having and not having mask.
+- `dice()` - calculate Dice coefficient.
+- `jaccard()` - Calculate Jaccard index.
+- `test_segmentation()` - Test segmentation model.
+- `test_clasification() - Test classification model.
+- `graph()` - Create train and validation loss graph.
+
 ## Models
+
+Implementation of models in Pytorch.
+
+- `DoubleConv()` - Auxiliary class to implement double convolution.
+- `UNet()` - 4 layers UNet with skip connections for segmentation.
+- `Auto()` - 4 layers Autoencoder without skip connections.
+- `ShortUNet()` - 3 layer UNet with skip connections for segmentation.
+- `ShortAuto()` - 3 layer Autoencoder without skip connections.
+- `UNetClas` - 4 layer UNet with skip connections and 2 fully connected layers for classification. 
+- `CNN()` - 4 encoder layers and 2 fully connected layers for classification.
+- `NetCNN()` - 2 convolution layers and 3 fully connected layers for classification.
+- `NetMLP` - 3 fully connected layers for classification.
