@@ -207,7 +207,7 @@ Implementation of 4 layers UNet and Autoencoder models using Pytorch.
 General functions used by many notebooks.
 
 - `select_device()` - Search if GPU is available. If is available select GPU, if not select CPU.
-- `loas_images()` - Load Data_Y or Data_Z images and masks(only on Data_Y).
+- `load_images()` - Load Data_Y or Data_Z images and masks(only on Data_Y).
 - `create_loader()` - Create DataLoaders from data.
 - `dice()` - calculates Dice coefficient.
 - `jaccard()` - calculates Jaccard index.
